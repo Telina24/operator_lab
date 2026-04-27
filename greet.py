@@ -6,6 +6,6 @@ def countdown_greeter(name: str, start_count: int = 9) -> None:
         print(f"{name} {count}")
 
 if __name__ == "__main__":
-    MY_NAME = "Taru"
+    MY_NAME = "TaruH"
     countdown_greeter(MY_NAME)
       
